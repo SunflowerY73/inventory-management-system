@@ -1,0 +1,51 @@
+# Maven build output
+target/
+
+# IDE build output
+out/
+bin/
+
+# IntelliJ IDEA local metadata
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse metadata
+.classpath
+.project
+.settings/
+
+# Local dependency copies (dependencies are managed by Maven)
+lib/
+*.jar
+
+# Generated archives and backups
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.bak
+*.tmp
+
+# Logs and runtime files
+*.log
+logs/
+*.pid
+*.hprof
+
+# Local environment and secret files
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+application-local.yaml
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# GitHub modernization tool runtime data
+.github/modernize/
